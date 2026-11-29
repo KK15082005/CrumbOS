@@ -1,0 +1,23 @@
+{
+  "name": "crumbos",
+  "version": "1.0.0",
+  "description": "Bakery Operation System",
+  "homepage": "https://github.com/KK15082005/CrumbOS#readme",
+  "bugs": {
+    "url": "https://github.com/KK15082005/CrumbOS/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/KK15082005/CrumbOS.git"
+  },
+  "license": "ISC",
+  "author": "Kamaljeet Kaur",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10"
+  }
+}
